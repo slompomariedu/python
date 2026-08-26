@@ -1,0 +1,245 @@
+total_bill;tip;sex;smoker;day;time;servings;Percentual Gorjeta;Pagante (Bom/Ruim)
+16.99;1.01;Female;No;Sun;Dinner;2;5.945;Pagador Ruim
+10.34;1.66;Male;No;Sun;Dinner;3;16.054;Pagador Ruim
+21.01;3.5;Male;No;Sun;Dinner;3;16.659;Guri gente boa
+23.68;3.31;Male;No;Sun;Dinner;2;13.978;Guri gente boa
+24.59;3.61;Female;No;Sun;Dinner;4;14.681;Guri gente boa
+25.29;4.71;Male;No;Sun;Dinner;4;18.624;Guri gente boa
+8.77;2.0;Male;No;Sun;Dinner;2;22.805;Pagador Ruim
+26.88;3.12;Male;No;Sun;Dinner;4;11.607;Guri gente boa
+15.04;1.96;Male;No;Sun;Dinner;2;13.032;Pagador Ruim
+14.78;3.23;Male;No;Sun;Dinner;2;21.854;Guri gente boa
+10.27;1.71;Male;No;Sun;Dinner;2;16.65;Pagador Ruim
+35.26;5.0;Female;No;Sun;Dinner;4;14.18;Guri gente boa
+15.42;1.57;Male;No;Sun;Dinner;2;10.182;Pagador Ruim
+18.43;3.0;Male;No;Sun;Dinner;4;16.278;Guri gente boa
+14.83;3.02;Female;No;Sun;Dinner;2;20.364;Guri gente boa
+21.58;3.92;Male;No;Sun;Dinner;2;18.165;Guri gente boa
+10.33;1.67;Female;No;Sun;Dinner;3;16.167;Pagador Ruim
+16.29;3.71;Male;No;Sun;Dinner;3;22.775;Guri gente boa
+16.97;3.5;Female;No;Sun;Dinner;3;20.625;Guri gente boa
+20.65;3.35;Male;No;Sat;Dinner;3;16.223;Guri gente boa
+17.92;4.08;Male;No;Sat;Dinner;2;22.768;Guri gente boa
+20.29;2.75;Female;No;Sat;Dinner;2;13.553;Pagador Ruim
+15.77;2.23;Female;No;Sat;Dinner;2;14.141;Pagador Ruim
+39.42;7.58;Male;No;Sat;Dinner;4;19.229;Guri gente boa
+19.82;3.18;Male;No;Sat;Dinner;2;16.044;Guri gente boa
+17.81;2.34;Male;No;Sat;Dinner;4;13.139;Pagador Ruim
+13.37;2.0;Male;No;Sat;Dinner;2;14.959;Pagador Ruim
+12.69;2.0;Male;No;Sat;Dinner;2;15.76;Pagador Ruim
+21.7;4.3;Male;No;Sat;Dinner;2;19.816;Guri gente boa
+19.65;3.0;Female;No;Sat;Dinner;2;15.267;Guri gente boa
+9.55;1.45;Male;No;Sat;Dinner;2;15.183;Pagador Ruim
+18.35;2.5;Male;No;Sat;Dinner;4;13.624;Pagador Ruim
+15.06;3.0;Female;No;Sat;Dinner;2;19.92;Guri gente boa
+20.69;2.45;Female;No;Sat;Dinner;4;11.841;Pagador Ruim
+17.78;3.27;Male;No;Sat;Dinner;2;18.391;Guri gente boa
+24.06;3.6;Male;No;Sat;Dinner;3;14.963;Guri gente boa
+16.31;2.0;Male;No;Sat;Dinner;3;12.262;Pagador Ruim
+16.93;3.07;Female;No;Sat;Dinner;3;18.133;Guri gente boa
+18.69;2.31;Male;No;Sat;Dinner;3;12.36;Pagador Ruim
+31.27;5.0;Male;No;Sat;Dinner;3;15.99;Guri gente boa
+16.04;2.24;Male;No;Sat;Dinner;3;13.965;Pagador Ruim
+17.46;2.54;Male;No;Sun;Dinner;2;14.548;Pagador Ruim
+13.94;3.06;Male;No;Sun;Dinner;2;21.951;Guri gente boa
+9.68;1.32;Male;No;Sun;Dinner;2;13.636;Pagador Ruim
+30.4;5.6;Male;No;Sun;Dinner;4;18.421;Guri gente boa
+18.29;3.0;Male;No;Sun;Dinner;2;16.402;Guri gente boa
+22.23;5.0;Male;No;Sun;Dinner;2;22.492;Guri gente boa
+32.4;6.0;Male;No;Sun;Dinner;4;18.519;Guri gente boa
+28.55;2.05;Male;No;Sun;Dinner;3;7.18;Pagador Ruim
+18.04;3.0;Male;No;Sun;Dinner;2;16.63;Guri gente boa
+12.54;2.5;Male;No;Sun;Dinner;2;19.936;Pagador Ruim
+10.29;2.6;Female;No;Sun;Dinner;2;25.267;Pagador Ruim
+34.81;5.2;Female;No;Sun;Dinner;4;14.938;Guri gente boa
+9.94;1.56;Male;No;Sun;Dinner;2;15.694;Pagador Ruim
+25.56;4.34;Male;No;Sun;Dinner;4;16.98;Guri gente boa
+19.49;3.51;Male;No;Sun;Dinner;2;18.009;Guri gente boa
+38.01;3.0;Male;Yes;Sat;Dinner;4;7.893;Guri gente boa
+26.41;1.5;Female;No;Sat;Dinner;2;5.68;Pagador Ruim
+11.24;1.76;Male;Yes;Sat;Dinner;2;15.658;Pagador Ruim
+48.27;6.73;Male;No;Sat;Dinner;4;13.942;Guri gente boa
+20.29;3.21;Male;Yes;Sat;Dinner;2;15.821;Guri gente boa
+13.81;2.0;Male;Yes;Sat;Dinner;2;14.482;Pagador Ruim
+11.02;1.98;Male;Yes;Sat;Dinner;2;17.967;Pagador Ruim
+18.29;3.76;Male;Yes;Sat;Dinner;4;20.558;Guri gente boa
+17.59;2.64;Male;No;Sat;Dinner;3;15.009;Pagador Ruim
+20.08;3.15;Male;No;Sat;Dinner;3;15.687;Guri gente boa
+16.45;2.47;Female;No;Sat;Dinner;2;15.015;Pagador Ruim
+3.07;1.0;Female;Yes;Sat;Dinner;1;32.573;Pagador Ruim
+20.23;2.01;Male;No;Sat;Dinner;2;9.936;Pagador Ruim
+15.01;2.09;Male;Yes;Sat;Dinner;2;13.924;Pagador Ruim
+12.02;1.97;Male;No;Sat;Dinner;2;16.389;Pagador Ruim
+17.07;3.0;Female;No;Sat;Dinner;3;17.575;Guri gente boa
+26.86;3.14;Female;Yes;Sat;Dinner;2;11.69;Guri gente boa
+25.28;5.0;Female;Yes;Sat;Dinner;2;19.778;Guri gente boa
+14.73;2.2;Female;No;Sat;Dinner;2;14.936;Pagador Ruim
+10.51;1.25;Male;No;Sat;Dinner;2;11.893;Pagador Ruim
+17.92;3.08;Male;Yes;Sat;Dinner;2;17.188;Guri gente boa
+27.2;4.0;Male;No;Thur;Lunch;4;14.706;Guri gente boa
+22.76;3.0;Male;No;Thur;Lunch;2;13.181;Guri gente boa
+17.29;2.71;Male;No;Thur;Lunch;2;15.674;Pagador Ruim
+19.44;3.0;Male;Yes;Thur;Lunch;2;15.432;Guri gente boa
+16.66;3.4;Male;No;Thur;Lunch;2;20.408;Guri gente boa
+10.07;1.83;Female;No;Thur;Lunch;1;18.173;Pagador Ruim
+32.68;5.0;Male;Yes;Thur;Lunch;2;15.3;Guri gente boa
+15.98;2.03;Male;No;Thur;Lunch;2;12.703;Pagador Ruim
+34.83;5.17;Female;No;Thur;Lunch;4;14.844;Guri gente boa
+13.03;2.0;Male;No;Thur;Lunch;2;15.349;Pagador Ruim
+18.28;4.0;Male;No;Thur;Lunch;2;21.882;Guri gente boa
+24.71;5.85;Male;No;Thur;Lunch;2;23.675;Guri gente boa
+21.16;3.0;Male;No;Thur;Lunch;2;14.178;Guri gente boa
+28.97;3.0;Male;Yes;Fri;Dinner;2;10.356;Guri gente boa
+22.49;3.5;Male;No;Fri;Dinner;2;15.562;Guri gente boa
+5.75;1.0;Female;Yes;Fri;Dinner;2;17.391;Pagador Ruim
+16.32;4.3;Female;Yes;Fri;Dinner;2;26.348;Guri gente boa
+22.75;3.25;Female;No;Fri;Dinner;2;14.286;Guri gente boa
+40.17;4.73;Male;Yes;Fri;Dinner;4;11.775;Guri gente boa
+27.28;4.0;Male;Yes;Fri;Dinner;2;14.663;Guri gente boa
+12.03;1.5;Male;Yes;Fri;Dinner;2;12.469;Pagador Ruim
+21.01;3.0;Male;Yes;Fri;Dinner;2;14.279;Guri gente boa
+12.46;1.5;Male;No;Fri;Dinner;2;12.039;Pagador Ruim
+11.35;2.5;Female;Yes;Fri;Dinner;2;22.026;Pagador Ruim
+15.38;3.0;Female;Yes;Fri;Dinner;2;19.506;Guri gente boa
+44.3;2.5;Female;Yes;Sat;Dinner;3;5.643;Pagador Ruim
+22.42;3.48;Female;Yes;Sat;Dinner;2;15.522;Guri gente boa
+20.92;4.08;Female;No;Sat;Dinner;2;19.503;Guri gente boa
+15.36;1.64;Male;Yes;Sat;Dinner;2;10.677;Pagador Ruim
+20.49;4.06;Male;Yes;Sat;Dinner;2;19.815;Guri gente boa
+25.21;4.29;Male;Yes;Sat;Dinner;2;17.017;Guri gente boa
+18.24;3.76;Male;No;Sat;Dinner;2;20.614;Guri gente boa
+14.31;4.0;Female;Yes;Sat;Dinner;2;27.952;Guri gente boa
+14.0;3.0;Male;No;Sat;Dinner;2;21.429;Guri gente boa
+7.25;1.0;Female;No;Sat;Dinner;1;13.793;Pagador Ruim
+38.07;4.0;Male;No;Sun;Dinner;3;10.507;Guri gente boa
+23.95;2.55;Male;No;Sun;Dinner;2;10.647;Pagador Ruim
+25.71;4.0;Female;No;Sun;Dinner;3;15.558;Guri gente boa
+17.31;3.5;Female;No;Sun;Dinner;2;20.22;Guri gente boa
+29.93;5.07;Male;No;Sun;Dinner;4;16.94;Guri gente boa
+10.65;1.5;Female;No;Thur;Lunch;2;14.085;Pagador Ruim
+12.43;1.8;Female;No;Thur;Lunch;2;14.481;Pagador Ruim
+24.08;2.92;Female;No;Thur;Lunch;4;12.126;Pagador Ruim
+11.69;2.31;Male;No;Thur;Lunch;2;19.76;Pagador Ruim
+13.42;1.68;Female;No;Thur;Lunch;2;12.519;Pagador Ruim
+14.26;2.5;Male;No;Thur;Lunch;2;17.532;Pagador Ruim
+15.95;2.0;Male;No;Thur;Lunch;2;12.539;Pagador Ruim
+12.48;2.52;Female;No;Thur;Lunch;2;20.192;Pagador Ruim
+29.8;4.2;Female;No;Thur;Lunch;6;14.094;Guri gente boa
+8.52;1.48;Male;No;Thur;Lunch;2;17.371;Pagador Ruim
+14.52;2.0;Female;No;Thur;Lunch;2;13.774;Pagador Ruim
+11.38;2.0;Female;No;Thur;Lunch;2;17.575;Pagador Ruim
+22.82;2.18;Male;No;Thur;Lunch;3;9.553;Pagador Ruim
+19.08;1.5;Male;No;Thur;Lunch;2;7.862;Pagador Ruim
+20.27;2.83;Female;No;Thur;Lunch;2;13.962;Pagador Ruim
+11.17;1.5;Female;No;Thur;Lunch;2;13.429;Pagador Ruim
+12.26;2.0;Female;No;Thur;Lunch;2;16.313;Pagador Ruim
+18.26;3.25;Female;No;Thur;Lunch;2;17.798;Guri gente boa
+8.51;1.25;Female;No;Thur;Lunch;2;14.689;Pagador Ruim
+10.33;2.0;Female;No;Thur;Lunch;2;19.361;Pagador Ruim
+14.15;2.0;Female;No;Thur;Lunch;2;14.134;Pagador Ruim
+16.0;2.0;Male;Yes;Thur;Lunch;2;12.5;Pagador Ruim
+13.16;2.75;Female;No;Thur;Lunch;2;20.897;Pagador Ruim
+17.47;3.5;Female;No;Thur;Lunch;2;20.034;Guri gente boa
+34.3;6.7;Male;No;Thur;Lunch;6;19.534;Guri gente boa
+41.19;5.0;Male;No;Thur;Lunch;5;12.139;Guri gente boa
+27.05;5.0;Female;No;Thur;Lunch;6;18.484;Guri gente boa
+16.43;2.3;Female;No;Thur;Lunch;2;13.999;Pagador Ruim
+8.35;1.5;Female;No;Thur;Lunch;2;17.964;Pagador Ruim
+18.64;1.36;Female;No;Thur;Lunch;3;7.296;Pagador Ruim
+11.87;1.63;Female;No;Thur;Lunch;2;13.732;Pagador Ruim
+9.78;1.73;Male;No;Thur;Lunch;2;17.689;Pagador Ruim
+7.51;2.0;Male;No;Thur;Lunch;2;26.631;Pagador Ruim
+14.07;2.5;Male;No;Sun;Dinner;2;17.768;Pagador Ruim
+13.13;2.0;Male;No;Sun;Dinner;2;15.232;Pagador Ruim
+17.26;2.74;Male;No;Sun;Dinner;3;15.875;Pagador Ruim
+24.55;2.0;Male;No;Sun;Dinner;4;8.147;Pagador Ruim
+19.77;2.0;Male;No;Sun;Dinner;4;10.116;Pagador Ruim
+29.85;5.14;Female;No;Sun;Dinner;5;17.219;Guri gente boa
+48.17;5.0;Male;No;Sun;Dinner;6;10.38;Guri gente boa
+25.0;3.75;Female;No;Sun;Dinner;4;15.0;Guri gente boa
+13.39;2.61;Female;No;Sun;Dinner;2;19.492;Pagador Ruim
+16.49;2.0;Male;No;Sun;Dinner;4;12.129;Pagador Ruim
+21.5;3.5;Male;No;Sun;Dinner;4;16.279;Guri gente boa
+12.66;2.5;Male;No;Sun;Dinner;2;19.747;Pagador Ruim
+16.21;2.0;Female;No;Sun;Dinner;3;12.338;Pagador Ruim
+13.81;2.0;Male;No;Sun;Dinner;2;14.482;Pagador Ruim
+17.51;3.0;Female;Yes;Sun;Dinner;2;17.133;Guri gente boa
+24.52;3.48;Male;No;Sun;Dinner;3;14.192;Guri gente boa
+20.76;2.24;Male;No;Sun;Dinner;2;10.79;Pagador Ruim
+31.71;4.5;Male;No;Sun;Dinner;4;14.191;Guri gente boa
+10.59;1.61;Female;Yes;Sat;Dinner;2;15.203;Pagador Ruim
+10.63;2.0;Female;Yes;Sat;Dinner;2;18.815;Pagador Ruim
+50.81;10.0;Male;Yes;Sat;Dinner;3;19.681;Guri gente boa
+15.81;3.16;Male;Yes;Sat;Dinner;2;19.987;Guri gente boa
+7.25;5.15;Male;Yes;Sun;Dinner;2;71.034;Guri gente boa
+31.85;3.18;Male;Yes;Sun;Dinner;2;9.984;Guri gente boa
+16.82;4.0;Male;Yes;Sun;Dinner;2;23.781;Guri gente boa
+32.9;3.11;Male;Yes;Sun;Dinner;2;9.453;Guri gente boa
+17.89;2.0;Male;Yes;Sun;Dinner;2;11.179;Pagador Ruim
+14.48;2.0;Male;Yes;Sun;Dinner;2;13.812;Pagador Ruim
+9.6;4.0;Female;Yes;Sun;Dinner;2;41.667;Guri gente boa
+34.63;3.55;Male;Yes;Sun;Dinner;2;10.251;Guri gente boa
+34.65;3.68;Male;Yes;Sun;Dinner;4;10.62;Guri gente boa
+23.33;5.65;Male;Yes;Sun;Dinner;2;24.218;Guri gente boa
+45.35;3.5;Male;Yes;Sun;Dinner;3;7.718;Guri gente boa
+23.17;6.5;Male;Yes;Sun;Dinner;4;28.054;Guri gente boa
+40.55;3.0;Male;Yes;Sun;Dinner;2;7.398;Guri gente boa
+20.69;5.0;Male;No;Sun;Dinner;5;24.166;Guri gente boa
+20.9;3.5;Female;Yes;Sun;Dinner;3;16.746;Guri gente boa
+30.46;2.0;Male;Yes;Sun;Dinner;5;6.566;Pagador Ruim
+18.15;3.5;Female;Yes;Sun;Dinner;3;19.284;Guri gente boa
+23.1;4.0;Male;Yes;Sun;Dinner;3;17.316;Guri gente boa
+15.69;1.5;Male;Yes;Sun;Dinner;2;9.56;Pagador Ruim
+19.81;4.19;Female;Yes;Thur;Lunch;2;21.151;Guri gente boa
+28.44;2.56;Male;Yes;Thur;Lunch;2;9.001;Pagador Ruim
+15.48;2.02;Male;Yes;Thur;Lunch;2;13.049;Pagador Ruim
+16.58;4.0;Male;Yes;Thur;Lunch;2;24.125;Guri gente boa
+7.56;1.44;Male;No;Thur;Lunch;2;19.048;Pagador Ruim
+10.34;2.0;Male;Yes;Thur;Lunch;2;19.342;Pagador Ruim
+43.11;5.0;Female;Yes;Thur;Lunch;4;11.598;Guri gente boa
+13.0;2.0;Female;Yes;Thur;Lunch;2;15.385;Pagador Ruim
+13.51;2.0;Male;Yes;Thur;Lunch;2;14.804;Pagador Ruim
+18.71;4.0;Male;Yes;Thur;Lunch;3;21.379;Guri gente boa
+12.74;2.01;Female;Yes;Thur;Lunch;2;15.777;Pagador Ruim
+13.0;2.0;Female;Yes;Thur;Lunch;2;15.385;Pagador Ruim
+16.4;2.5;Female;Yes;Thur;Lunch;2;15.244;Pagador Ruim
+20.53;4.0;Male;Yes;Thur;Lunch;4;19.484;Guri gente boa
+16.47;3.23;Female;Yes;Thur;Lunch;3;19.611;Guri gente boa
+26.59;3.41;Male;Yes;Sat;Dinner;3;12.824;Guri gente boa
+38.73;3.0;Male;Yes;Sat;Dinner;4;7.746;Guri gente boa
+24.27;2.03;Male;Yes;Sat;Dinner;2;8.364;Pagador Ruim
+12.76;2.23;Female;Yes;Sat;Dinner;2;17.476;Pagador Ruim
+30.06;2.0;Male;Yes;Sat;Dinner;3;6.653;Pagador Ruim
+25.89;5.16;Male;Yes;Sat;Dinner;4;19.93;Guri gente boa
+48.33;9.0;Male;No;Sat;Dinner;4;18.622;Guri gente boa
+13.27;2.5;Female;Yes;Sat;Dinner;2;18.839;Pagador Ruim
+28.17;6.5;Female;Yes;Sat;Dinner;3;23.074;Guri gente boa
+12.9;1.1;Female;Yes;Sat;Dinner;2;8.527;Pagador Ruim
+28.15;3.0;Male;Yes;Sat;Dinner;5;10.657;Guri gente boa
+11.59;1.5;Male;Yes;Sat;Dinner;2;12.942;Pagador Ruim
+7.74;1.44;Male;Yes;Sat;Dinner;2;18.605;Pagador Ruim
+30.14;3.09;Female;Yes;Sat;Dinner;4;10.252;Guri gente boa
+12.16;2.2;Male;Yes;Fri;Lunch;2;18.092;Pagador Ruim
+13.42;3.48;Female;Yes;Fri;Lunch;2;25.931;Guri gente boa
+8.58;1.92;Male;Yes;Fri;Lunch;1;22.378;Pagador Ruim
+15.98;3.0;Female;No;Fri;Lunch;3;18.773;Guri gente boa
+13.42;1.58;Male;Yes;Fri;Lunch;2;11.773;Pagador Ruim
+16.27;2.5;Female;Yes;Fri;Lunch;2;15.366;Pagador Ruim
+10.09;2.0;Female;Yes;Fri;Lunch;2;19.822;Pagador Ruim
+20.45;3.0;Male;No;Sat;Dinner;4;14.67;Guri gente boa
+13.28;2.72;Male;No;Sat;Dinner;2;20.482;Pagador Ruim
+22.12;2.88;Female;Yes;Sat;Dinner;2;13.02;Pagador Ruim
+24.01;2.0;Male;Yes;Sat;Dinner;4;8.33;Pagador Ruim
+15.69;3.0;Male;Yes;Sat;Dinner;3;19.12;Guri gente boa
+11.61;3.39;Male;No;Sat;Dinner;2;29.199;Guri gente boa
+10.77;1.47;Male;No;Sat;Dinner;2;13.649;Pagador Ruim
+15.53;3.0;Male;Yes;Sat;Dinner;2;19.317;Guri gente boa
+10.07;1.25;Male;No;Sat;Dinner;2;12.413;Pagador Ruim
+12.6;1.0;Male;Yes;Sat;Dinner;2;7.937;Pagador Ruim
+32.83;1.17;Male;Yes;Sat;Dinner;2;3.564;Pagador Ruim
+35.83;4.67;Female;No;Sat;Dinner;3;13.034;Guri gente boa
+29.03;5.92;Male;No;Sat;Dinner;3;20.393;Guri gente boa
+27.18;2.0;Female;Yes;Sat;Dinner;2;7.358;Pagador Ruim
+22.67;2.0;Male;Yes;Sat;Dinner;2;8.822;Pagador Ruim
+17.82;1.75;Male;No;Sat;Dinner;2;9.82;Pagador Ruim
+18.78;3.0;Female;No;Thur;Dinner;2;15.974;Guri gente boa
